@@ -2,6 +2,7 @@
 
 A step-by-step build of a computer use agent: an agent that looks at the screen, decides what to do, and controls the mouse and keyboard to complete tasks across real desktop applications. Built with free tools only: Groq vision models for reasoning, PyAutoGUI for control, and Tesseract for OCR.
 
+
 This is Phase 7 of my AI agents learning journey, extending the browser-only agent from the previous phase to full OS-level control.
 
 ## What This Repo Covers
